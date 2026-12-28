@@ -1,6 +1,16 @@
 # Intelligent Bipedal Robot System
 
+[![简体中文](docs/images/zh.svg)](README_cn.md)
+
 An intelligent bipedal robot based on RDK (Horizon Robotics) + ROS2 Humble, integrating three core capabilities: **Reinforcement Learning Motion Control**, **Face Visual Recognition**, and **DeepSeek Voice Agent**. The robot can be controlled via gamepad for walking, and also responds to voice commands (motion control, node start/stop).
+
+## Finished Robots
+
+These are the two bipedal robots we built for the embedded systems competition.
+
+![Two assembled bipedal robots with white and dark blue front panels](docs/images/finished-robots.jpg)
+
+[Hardware files](硬件/硬件/) include 3D printing and machining files, PCB designs, and a schematic.
 
 ## Open Source License & Content Scope
 
