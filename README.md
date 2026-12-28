@@ -2,6 +2,8 @@
 
 [![简体中文](docs/images/zh.svg)](README_cn.md)
 
+**Project contributor**  fan666 ([@2838663405-stack](https://github.com/2838663405-stack)) · [Commit history](https://github.com/2838663405-stack/robot_land/commits/master/?author=2838663405-stack)
+
 An intelligent bipedal robot based on RDK (Horizon Robotics) + ROS2 Humble, integrating three core capabilities: **Reinforcement Learning Motion Control**, **Face Visual Recognition**, and **DeepSeek Voice Agent**. The robot can be controlled via gamepad for walking, and also responds to voice commands (motion control, node start/stop).
 
 ## Finished Robots

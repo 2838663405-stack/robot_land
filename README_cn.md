@@ -2,6 +2,8 @@
 
 [![English](docs/images/en.svg)](README.md)
 
+**项目贡献者**  fan666 ([@2838663405-stack](https://github.com/2838663405-stack)) · [提交记录](https://github.com/2838663405-stack/robot_land/commits/master/?author=2838663405-stack)
+
 基于 RDK（地平线旭日）+ ROS2 Humble 的智能双足机器人，集成 **强化学习运动控制**、**人脸视觉识别**、**DeepSeek 语音智能体** 三大核心能力。机器人可通过手柄遥控行走，也能用语音唤醒并下达指令（控制运动、启停各功能节点）。
 
 ## 机器人实物
